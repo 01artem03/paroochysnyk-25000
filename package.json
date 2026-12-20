@@ -1,0 +1,7 @@
+{
+  "name": "paroochysnyk-2500",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": { "build": "echo static" }
+}
