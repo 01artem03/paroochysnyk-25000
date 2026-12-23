@@ -1,0 +1,983 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Пароочисник 2500 Вт — відмиває жир і наліт без хімії | 1 490 ₴</title>
+<meta name="description" content="Пароочисник 2500 Вт, 8 насадок, пара до 105 °C. Відмиває жир, наліт і шви плитки без хімії. Оплата при отриманні, огляд на Новій пошті.">
+<meta name="theme-color" content="#041417">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;600;800&display=swap" rel="stylesheet">
+<link rel="preload" as="image" href="g2_s.webp" imagesrcset="g2_s.webp 640w, g2.webp 900w" imagesizes="(max-width:760px) 100vw, 520px" fetchpriority="high">
+<style>
+:root{
+ --bg:#041417;--bg2:#061c21;--s1:#08232a;--s2:#0b2c35;--line:rgba(94,234,212,.13);--line2:rgba(94,234,212,.28);
+ --teal:#2dd4bf;--cyan:#22d3ee;--mint:#99f6e4;--text:#eef8f9;--mute:#bcd3d8;
+ --hot:#ff6b2c;--hot2:#ff9447;--ok:#34d399;--bad:#f87171;--r:22px;
+ --ease:cubic-bezier(.2,.7,.2,1);
+}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%;overflow-x:hidden}
+body{margin:0;background:var(--bg);color:var(--text);font:16px/1.6 "Manrope",system-ui,-apple-system,"Segoe UI",sans-serif;overflow-x:hidden;-webkit-font-smoothing:antialiased}
+img,video{max-width:100%;height:auto;display:block}
+a{color:inherit}
+button{font:inherit}
+.wrap{max-width:1120px;margin:0 auto;padding:0 20px}
+h1,h2,h3{font-weight:800;letter-spacing:-.025em;margin:0}
+h1{font-size:clamp(30px,5vw,54px);line-height:1.06}
+h2{font-size:clamp(26px,3.4vw,38px);line-height:1.14;margin-bottom:10px}
+h3{font-size:18px;line-height:1.3}
+p{margin:0 0 12px}
+.mute{color:var(--mute)}
+section{padding:64px 0;position:relative}
+.alt{background:var(--bg2)}
+.eyebrow{display:inline-block;font-weight:800;font-size:13px;letter-spacing:.14em;text-transform:uppercase;color:var(--teal);margin-bottom:10px}
+.sub{color:var(--mute);max-width:640px;margin-bottom:24px;font-size:17px}
+.note{font-size:14px;color:var(--mute);margin-top:12px}
+
+/* buttons */
+.btn{position:relative;overflow:hidden;display:inline-flex;align-items:center;justify-content:center;gap:10px;background:linear-gradient(135deg,var(--hot),var(--hot2));color:#fff;font:800 18px "Manrope",sans-serif;padding:0 28px;min-height:56px;border-radius:16px;border:0;cursor:pointer;text-decoration:none;box-shadow:0 14px 34px -10px rgba(255,107,44,.75),inset 0 1px 0 rgba(255,255,255,.28);transition:transform .15s var(--ease),box-shadow .2s;-webkit-tap-highlight-color:transparent;touch-action:manipulation}
+.btn:hover{transform:translateY(-2px)}
+.btn:active{transform:scale(.985)}
+.btn:after{content:"";position:absolute;top:0;bottom:0;left:0;width:30%;background:linear-gradient(90deg,transparent,rgba(255,255,255,.35),transparent);transform:translateX(-150%) skewX(-20deg);animation:shine 4s 1.5s infinite;will-change:transform}
+@keyframes shine{0%{transform:translateX(-150%) skewX(-20deg)}35%,100%{transform:translateX(450%) skewX(-20deg)}}
+.btn.ghost{background:transparent;border:1.5px solid var(--line2);box-shadow:none;color:var(--text)}
+.btn.ghost:after{display:none}
+.btn.full{width:100%}
+.btn[disabled]{opacity:.7;cursor:wait}
+
+/* decor: strip, garland, snow */
+.strip{background:linear-gradient(90deg,var(--hot),var(--hot2));color:#fff;font-weight:800;font-size:13px;white-space:nowrap;overflow:hidden;padding:7px 0;contain:paint}
+.strip div{display:inline-block;animation:run 32s linear infinite;will-change:transform}
+.strip span{margin:0 22px}
+@keyframes run{to{transform:translateX(-50%)}}
+.garland{height:14px;background:var(--bg);overflow:hidden;position:relative;contain:paint}
+.garland:before{content:"";position:absolute;left:0;right:0;top:3px;height:1px;background:rgba(255,255,255,.16)}
+.garland i{position:absolute;top:3px;width:8px;height:10px;border-radius:50% 50% 45% 45%;animation:bulb 1.6s ease-in-out infinite;will-change:opacity}
+@keyframes bulb{0%,100%{opacity:.3}50%{opacity:1}}
+.snow{position:absolute;inset:0;pointer-events:none;overflow:hidden;z-index:0}
+.flake{position:absolute;top:-24px;color:#fff;opacity:.5;animation:fall linear infinite;will-change:transform}
+@keyframes fall{0%{transform:translate3d(0,-24px,0) rotate(0)}50%{transform:translate3d(14px,45vh,0) rotate(180deg)}100%{transform:translate3d(-8px,95vh,0) rotate(360deg)}}
+.paused .flake,.paused.garland i{animation-play-state:paused}
+
+/* header */
+.hdr{position:sticky;top:0;z-index:30;background:rgba(4,20,23,.82);backdrop-filter:saturate(1.4) blur(12px);-webkit-backdrop-filter:saturate(1.4) blur(12px);border-bottom:1px solid var(--line)}
+.hdr .wrap{display:flex;align-items:center;justify-content:space-between;height:56px;gap:12px}
+.logo{display:flex;align-items:center;gap:9px;font-weight:800;font-size:15px;letter-spacing:.04em;text-decoration:none}
+.logo i{width:30px;height:30px;border-radius:9px;display:grid;place-items:center;font-style:normal;font-size:16px;background:linear-gradient(135deg,var(--teal),var(--cyan));color:#042126}
+.hdr .cta{display:flex;align-items:center;gap:10px;text-decoration:none;font-weight:800}
+.hdr .cta span{font-size:15px}
+.hdr .cta b{display:inline-flex;align-items:center;min-height:44px;background:var(--hot);color:#fff;border-radius:12px;padding:0 14px;font-size:15px}
+
+/* hero */
+.hero{overflow:hidden;padding:34px 0 56px;background:radial-gradient(900px 520px at 80% 20%,rgba(45,212,191,.16),transparent 60%),radial-gradient(700px 480px at 0% 100%,rgba(34,211,238,.10),transparent 60%)}
+.hgrid{position:relative;z-index:1;display:grid;grid-template-columns:1.05fr .95fr;gap:46px;align-items:center}
+.hero h1 em{font-style:normal;background:linear-gradient(90deg,var(--mint),var(--cyan));-webkit-background-clip:text;background-clip:text;color:transparent}
+.hero .lead{color:var(--mute);font-size:17px;margin:14px 0 0;max-width:520px}
+.kf{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;margin-top:18px;max-width:520px}
+.kf span{display:flex;flex-direction:column;background:rgba(45,212,191,.07);border:1px solid var(--line2);border-radius:14px;padding:10px 12px;font-size:13px;color:var(--mute);line-height:1.25}
+.kf i{font-style:normal;font-size:16px;margin-bottom:4px}
+.kf b{color:var(--text);font-size:16px;font-weight:800;white-space:nowrap}
+.shotw{position:relative}
+.shotw:before{content:"";position:absolute;inset:-24px;background:radial-gradient(closest-side,rgba(45,212,191,.32),transparent);filter:blur(24px);pointer-events:none}
+.shot{position:relative;border-radius:28px;background:linear-gradient(180deg,#e4e4e4,#f1f1f1);overflow:hidden;box-shadow:0 40px 90px -30px rgba(0,0,0,.7)}
+.shot img{width:100%;aspect-ratio:1/1;object-fit:cover}
+.shot .tag{position:absolute;left:14px;bottom:14px;background:rgba(4,20,23,.86);color:#fff;font-weight:800;font-size:13px;padding:7px 12px;border-radius:12px}
+.price{display:flex;align-items:flex-end;gap:14px;margin:22px 0 14px}
+.price b{font-size:clamp(42px,6vw,58px);line-height:.95;font-weight:800;letter-spacing:-.03em;white-space:nowrap}
+.price span{color:var(--mint);font-weight:700;font-size:15px;line-height:1.35;padding-bottom:3px}
+.btn.big{min-height:62px;font-size:19px;padding:0 34px}
+.pay{display:flex;flex-wrap:wrap;gap:6px 18px;margin-top:12px;font-size:15px;font-weight:700;color:var(--mint)}
+
+/* demo video */
+.vgrid{display:grid;grid-template-columns:minmax(0,340px) 1fr;gap:48px;align-items:center}
+.vid{position:relative;border-radius:24px;overflow:hidden;aspect-ratio:9/16;background:#06181c;box-shadow:0 30px 70px -25px rgba(0,0,0,.8);border:1px solid var(--line)}
+.vid video{position:absolute;inset:0;width:100%;height:100%!important;object-fit:cover}
+.vid .play{position:absolute;inset:0;display:grid;place-items:center;background:linear-gradient(180deg,rgba(4,20,23,0) 40%,rgba(4,20,23,.75));border:0;color:#fff;cursor:pointer;padding:0}
+.vid .play span{width:76px;height:76px;border-radius:50%;display:grid;place-items:center;background:rgba(255,107,44,.95);box-shadow:0 0 0 10px rgba(255,107,44,.25);font-size:28px;padding-left:5px}
+.vid .play em{position:absolute;left:0;right:0;bottom:18px;text-align:center;font-style:normal;font-weight:800;font-size:15px}
+.vid .snd{position:absolute;right:10px;top:10px;min-height:44px;padding:0 14px;border-radius:12px;border:1px solid rgba(255,255,255,.2);background:rgba(4,20,23,.72);color:#fff;font-weight:800;font-size:14px;cursor:pointer;display:none}
+.vid.playing .play{display:none}.vid.playing .snd{display:block}
+.cap{font-size:14px;color:var(--mute);text-align:center;margin-top:8px}
+.steps{display:grid;gap:10px;margin:18px 0 22px}
+.step{display:grid;grid-template-columns:42px 1fr;gap:14px;align-items:start;background:var(--s1);border:1px solid var(--line);border-radius:18px;padding:14px 16px}
+.step i{font-style:normal;width:42px;height:42px;border-radius:12px;display:grid;place-items:center;font-weight:800;background:rgba(45,212,191,.12);color:var(--teal);border:1px solid var(--line2)}
+.step p{margin:2px 0 0;color:var(--mute);font-size:16px}
+
+/* before/after */
+.tabs{display:flex;gap:8px;overflow-x:auto;scrollbar-width:none;margin:0 0 14px;padding-bottom:2px}
+.tabs::-webkit-scrollbar{display:none}
+.tab{flex:none;min-height:44px;padding:0 16px;border-radius:99px;border:1.5px solid var(--line2);background:transparent;color:var(--text);font-weight:800;font-size:15px;cursor:pointer}
+.tab.on{background:var(--teal);border-color:var(--teal);color:#042126}
+.bawrap{display:grid;grid-template-columns:minmax(0,440px) 1fr;gap:40px;align-items:center}
+.cmp{position:relative;border-radius:22px;overflow:hidden;aspect-ratio:4/5;background:#0b2c35;user-select:none;-webkit-user-select:none;touch-action:pan-y;box-shadow:0 30px 60px -30px rgba(0,0,0,.8);border:1px solid var(--line)}
+.cmp img{position:absolute;inset:0;width:100%;height:100%!important;object-fit:cover;pointer-events:none}
+.cmp .bef{clip-path:inset(0 calc(100% - var(--x,50%)) 0 0)}
+.cmp .bar{position:absolute;top:0;bottom:0;left:var(--x,50%);width:3px;margin-left:-1.5px;background:#fff;box-shadow:0 0 12px rgba(0,0,0,.5);pointer-events:none}
+.cmp .knob{position:absolute;top:50%;left:var(--x,50%);width:52px;height:52px;margin:-26px 0 0 -26px;border-radius:50%;background:#fff;color:#042126;display:grid;place-items:center;font-weight:800;font-size:18px;box-shadow:0 8px 24px rgba(0,0,0,.45);pointer-events:none}
+.cmp .lb{position:absolute;top:12px;font-size:13px;font-weight:800;padding:5px 10px;border-radius:9px;pointer-events:none}
+.cmp .lb.l{left:12px;background:rgba(4,20,23,.85)}
+.cmp .lb.r{right:12px;background:var(--teal);color:#042126}
+.cmp input{position:absolute;inset:0;width:100%;height:100%;opacity:0;margin:0;cursor:ew-resize;touch-action:pan-y}
+.bainfo h3{font-size:22px;margin-bottom:6px}
+.bainfo p{color:var(--mute)}
+.hint{display:inline-flex;align-items:center;gap:8px;font-size:14px;color:var(--mint);font-weight:700;margin-top:4px}
+
+/* benefits */
+.bens{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px}
+.ben{background:var(--s1);border:1px solid var(--line);border-radius:20px;padding:18px}
+.ben i{font-style:normal;font-size:26px;display:block;margin-bottom:8px}
+.ben h3{font-size:17px;margin-bottom:4px}
+.ben p{margin:0;color:var(--mute);font-size:15px;line-height:1.5}
+
+/* vs */
+.vs{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+.vs>div{border-radius:20px;padding:20px;border:1px solid var(--line);background:var(--s1)}
+.vs .good{border-color:rgba(45,212,191,.55);box-shadow:0 18px 40px -22px rgba(45,212,191,.6)}
+.vs h3{margin-bottom:10px}
+.vs ul{list-style:none;padding:0;margin:0;display:grid;gap:9px;font-size:16px;line-height:1.45}
+.vs li{display:grid;grid-template-columns:20px 1fr;gap:6px}
+.vs .bad li:before{content:"✕";color:var(--bad);font-weight:800}
+.vs .good li:before{content:"✓";color:var(--ok);font-weight:800}
+
+/* nozzles */
+.noz{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
+.nz{background:var(--s1);border:1px solid var(--line);border-radius:20px;overflow:hidden;display:flex;flex-direction:column}
+.nz img{width:100%;aspect-ratio:410/226;object-fit:cover;background:#111}
+.nz div{padding:12px 14px 14px;display:flex;flex-direction:column;flex:1}
+.nz h3{font-size:17px}
+.nz p{margin:4px 0 8px;color:var(--mute);font-size:15px;line-height:1.45}
+.nz small{margin-top:auto;font-size:13px;font-weight:700;color:var(--mint);background:rgba(45,212,191,.1);border-radius:9px;padding:5px 9px;line-height:1.35}
+
+/* box */
+.box{display:grid;grid-template-columns:minmax(0,320px) 1fr;gap:44px;align-items:center}
+.inbox{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin:18px 0 0}
+.inbox div{background:var(--s1);border:1px solid var(--line);border-radius:14px;padding:12px 14px;font-weight:800;font-size:15px}
+.inbox div span{display:block;color:var(--mute);font-weight:600;font-size:13px}
+
+/* specs */
+.specs{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px}
+.spec{background:var(--s1);border:1px solid var(--line);border-radius:16px;padding:14px 16px}
+.spec span{display:block;color:var(--mute);font-size:14px}.spec b{font-size:19px}
+
+/* packs */
+.packs{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;align-items:stretch}
+.pk{position:relative;display:flex;flex-direction:column;text-align:left;width:100%;background:linear-gradient(180deg,var(--s2),var(--s1));border:2px solid var(--line);border-radius:26px;padding:12px 12px 18px;color:var(--text);cursor:pointer;transition:border-color .2s,box-shadow .2s,transform .2s var(--ease);-webkit-tap-highlight-color:transparent}
+.pk:hover{transform:translateY(-3px)}
+.pk.rec{border-color:rgba(255,107,44,.55)}
+.pk.sel{border-color:var(--hot);box-shadow:0 0 0 4px rgba(255,107,44,.18),0 30px 70px -30px rgba(255,107,44,.6)}
+.pk .im{border-radius:18px;overflow:hidden;background:#cacaca}
+.pk .im img{width:100%;aspect-ratio:16/10;object-fit:cover}
+.pk .badge{position:absolute;top:-13px;left:50%;transform:translateX(-50%);white-space:nowrap;font-size:13px;font-weight:800;padding:6px 14px;border-radius:99px;background:var(--hot);color:#fff;box-shadow:0 8px 20px -6px rgba(255,107,44,.8);z-index:1}
+.pk .badge.b2{background:var(--teal);color:#042126;box-shadow:none}
+.pk .body{padding:14px 8px 0;display:flex;flex-direction:column;flex:1}
+.pk .top{display:flex;justify-content:space-between;align-items:center;gap:10px}
+.pk .t{font-size:12px;font-weight:800;letter-spacing:.12em;text-transform:uppercase;color:var(--mute)}
+.pk .radio{width:26px;height:26px;border-radius:50%;border:2px solid var(--mute);display:grid;place-items:center;flex:none}
+.pk.sel .radio{border-color:var(--hot);background:var(--hot)}
+.pk.sel .radio:after{content:"✓";color:#fff;font-weight:800;font-size:14px}
+.pk h3{font-size:21px;margin:2px 0 8px}
+.pk .pp{display:flex;align-items:baseline;gap:10px;flex-wrap:wrap}
+.pk .pp b{font-size:36px;font-weight:800;letter-spacing:-.03em;line-height:1}
+.pk .pp s{color:var(--mute);font-size:16px}
+.pk .per{display:flex;flex-wrap:wrap;gap:6px;margin:10px 0 12px}
+.pk .per span{font-size:13px;font-weight:800;border-radius:9px;padding:4px 9px;background:rgba(45,212,191,.1);color:var(--mint)}
+.pk .per span.sv{background:rgba(255,107,44,.14);color:#ffb68a}
+.pk ul{list-style:none;padding:0;margin:0 0 16px;display:grid;gap:8px;font-size:15px}
+.pk li{display:grid;grid-template-columns:22px 1fr;gap:4px}
+.pk li:before{content:"✓";color:var(--ok);font-weight:800}
+.pk li.gf:before{content:"🎁"}
+.pk li.n{color:var(--mute)}.pk li.n:before{content:"—";color:var(--mute)}
+.pk .pick{margin-top:auto;display:flex;align-items:center;justify-content:center;min-height:52px;border-radius:14px;font-weight:800;font-size:17px;border:1.5px solid var(--line2)}
+.pk.sel .pick{background:linear-gradient(135deg,var(--hot),var(--hot2));border-color:transparent;color:#fff}
+.gifts{display:flex;align-items:center;gap:16px;margin-top:22px;background:var(--s1);border:1px dashed var(--line2);border-radius:20px;padding:14px}
+.gifts img{width:86px;height:86px;border-radius:14px;object-fit:cover;background:#fff;flex:none}
+.gifts p{margin:0;font-size:15px;color:var(--mute)}.gifts b{color:var(--text)}
+.choice{display:flex;align-items:center;justify-content:space-between;gap:14px;margin-top:18px;background:var(--s2);border:1px solid var(--line2);border-radius:20px;padding:14px 14px 14px 18px}
+.choice b{font-size:22px}.choice small{display:block;color:var(--mute);font-size:14px;font-weight:600}
+
+/* delivery */
+.dl{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px}
+.d{background:var(--s1);border:1px solid var(--line);border-radius:18px;padding:16px}
+.d i{font-style:normal;font-size:24px;display:block;margin-bottom:6px}
+.d h3{font-size:17px;margin-bottom:4px}.d p{margin:0;color:var(--mute);font-size:15px;line-height:1.5}
+
+/* order form */
+.order{background:radial-gradient(700px 400px at 100% 0%,rgba(255,107,44,.14),transparent 60%),var(--bg2);border-top:1px solid var(--line);scroll-margin-top:56px}
+.ogrid{display:grid;grid-template-columns:.9fr 1.1fr;gap:44px;align-items:start}
+.form{background:var(--s1);border:1px solid var(--line2);border-radius:26px;padding:24px;box-shadow:0 40px 80px -40px rgba(0,0,0,.8)}
+.form .l{display:block;font-weight:800;font-size:15px;margin:0 0 6px}
+.form input[type=text],.form input[type=tel]{width:100%;font:600 17px "Manrope",sans-serif;color:var(--text);background:#05181c;border:1.5px solid var(--line2);border-radius:14px;padding:0 16px;min-height:56px;transition:border-color .15s,box-shadow .15s}
+.form input::placeholder{color:#7fa0a6}
+.form input:focus{outline:0;border-color:var(--teal);box-shadow:0 0 0 4px rgba(45,212,191,.18)}
+.form input.err{border-color:var(--bad);box-shadow:0 0 0 4px rgba(248,113,113,.15)}
+.fld{margin-bottom:14px}
+.msg{display:none;color:#fca5a5;font-size:14px;font-weight:700;margin-top:6px}
+.opts{display:grid;gap:8px;margin-bottom:6px}
+.opt{position:relative;display:flex;align-items:center;gap:12px;border:1.5px solid var(--line2);border-radius:14px;padding:12px 14px;min-height:60px;cursor:pointer;transition:border-color .15s,background .15s}
+.opt input{position:absolute;opacity:0;pointer-events:none}
+.opt .dot{width:22px;height:22px;border-radius:50%;border:2px solid var(--mute);flex:none;display:grid;place-items:center}
+.opt .tx{flex:1;font-weight:800;font-size:16px;line-height:1.25}
+.opt .tx small{display:block;font-weight:600;color:var(--mute);font-size:13px}
+.opt .pr{font-weight:800;font-size:17px;white-space:nowrap}
+.opt.on{border-color:var(--hot);background:rgba(255,107,44,.08)}
+.opt.on .dot{border-color:var(--hot)}.opt.on .dot:after{content:"";width:10px;height:10px;border-radius:50%;background:var(--hot)}
+.opt .hit{position:absolute;top:-10px;right:12px;font-size:12px;font-weight:800;background:var(--hot);color:#fff;border-radius:99px;padding:2px 9px}
+.total{display:flex;justify-content:space-between;align-items:center;gap:10px;font-weight:800;padding:14px 2px;border-top:1px solid var(--line);margin-top:10px}
+.total b{font-size:24px;white-space:nowrap}
+.total small{display:block;font-weight:600;color:var(--mute);font-size:13px}
+.ferr{display:none;background:rgba(248,113,113,.12);border:1px solid rgba(248,113,113,.35);color:#fecaca;border-radius:12px;padding:10px 12px;font-size:14px;font-weight:700;margin-bottom:12px}
+.fine{font-size:13px;color:var(--mute);margin:12px 0 0;text-align:center}
+.ok{display:none;text-align:center;padding:24px 6px}
+.ok .ic{width:64px;height:64px;border-radius:50%;margin:0 auto 12px;display:grid;place-items:center;font-size:30px;background:rgba(52,211,153,.14);color:var(--ok)}
+.ok b{display:block;font-size:22px;margin-bottom:6px}
+.hp{position:absolute;left:-9999px;width:1px;height:1px;opacity:0}
+.olist{display:grid;gap:8px;margin-top:18px;color:var(--mute);font-weight:700}
+.olist span:before{content:"✓";color:var(--ok);margin-right:8px}
+
+/* faq */
+details{background:var(--s1);border:1px solid var(--line);border-radius:16px;margin-bottom:10px;overflow:hidden}
+summary{cursor:pointer;list-style:none;padding:16px 52px 16px 18px;min-height:56px;font-weight:800;position:relative}
+summary::-webkit-details-marker{display:none}
+summary:after{content:"+";position:absolute;right:18px;top:12px;font-size:24px;color:var(--teal);transition:transform .2s}
+details[open] summary:after{transform:rotate(45deg)}
+details p{padding:0 18px 16px;margin:0;color:var(--mute)}
+
+/* sticky bar */
+.sticky{position:fixed;z-index:40;left:10px;right:10px;bottom:calc(10px + env(safe-area-inset-bottom));display:none;align-items:center;justify-content:space-between;gap:12px;background:rgba(6,28,33,.94);backdrop-filter:blur(12px);-webkit-backdrop-filter:blur(12px);border:1px solid var(--line2);border-radius:18px;padding:8px 8px 8px 16px;box-shadow:0 20px 40px -12px rgba(0,0,0,.7);transform:translateY(150%);transition:transform .3s var(--ease);will-change:transform}
+.sticky.on{transform:none}
+.sticky>div{flex:1;min-width:0}
+.sticky b{font-size:21px;line-height:1;white-space:nowrap}
+.sticky small{display:block;color:var(--mint);font-size:13px;font-weight:700;margin-top:3px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.sticky .btn{flex:none;min-height:52px;padding:0 22px;font-size:17px;animation:pulse 2.4s ease-out infinite}
+@keyframes pulse{0%{box-shadow:0 0 0 0 rgba(255,107,44,.55)}70%{box-shadow:0 0 0 12px rgba(255,107,44,0)}100%{box-shadow:0 0 0 0 rgba(255,107,44,0)}}
+
+/* reveal */
+.rv{opacity:0;transform:translateY(16px);transition:opacity .6s var(--ease),transform .6s var(--ease)}
+.rv.in{opacity:1;transform:none}
+
+/* tablet */
+@media(max-width:960px){
+ .hgrid,.vgrid,.box,.ogrid,.bawrap{grid-template-columns:minmax(0,1fr);gap:26px}
+ .vgrid .vid,.box .vid{max-width:320px;margin:0 auto}
+ .bawrap .cmp{max-width:460px;margin:0 auto;width:100%}
+ .packs{grid-template-columns:minmax(0,1fr);gap:24px;max-width:560px;margin:0 auto}
+ .noz{grid-template-columns:repeat(2,minmax(0,1fr))}
+ .specs,.bens,.dl{grid-template-columns:repeat(2,minmax(0,1fr))}
+}
+/* phone */
+@media(max-width:760px){
+ section{padding:46px 0}
+ .wrap{padding:0 16px}
+ .hero{padding:14px 0 30px}
+ .hgrid{gap:12px}
+ .htext{display:contents}
+ .h-top{order:1}.shotw{order:2}.h-buy{order:3}
+ .hero .eyebrow{display:none}
+ .hero h1{font-size:clamp(27px,7.8vw,34px)}
+ .hero .lead{font-size:16px;margin:8px 0 0;line-height:1.45}
+ .kf{margin-top:12px;gap:6px}.kf span{padding:8px 9px;font-size:12px}.kf i{font-size:14px;margin-bottom:2px}.kf b{font-size:15px}
+ .shot{border-radius:22px}
+ .shot img{aspect-ratio:16/10;object-position:50% 55%}
+ .shot .tag{left:10px;bottom:10px;font-size:12px;padding:6px 10px}
+ .price{margin:2px 0 10px;gap:12px}.price b{font-size:44px}.price span{font-size:14px}
+ .btn.big{width:100%;min-height:60px}
+ .pay{justify-content:center;font-size:14px}
+ .hdr .cta span{display:none}
+ .noz{gap:10px}
+ .nz div{padding:10px 12px 12px}.nz h3{font-size:16px}.nz p{font-size:15px}.nz small{font-size:13px}
+ .bens,.dl{gap:10px}.ben,.d{padding:14px}.ben p,.d p{font-size:16px;line-height:1.45}
+ .vs{grid-template-columns:minmax(0,1fr)}
+ .inbox{grid-template-columns:minmax(0,1fr) minmax(0,1fr)}
+ .form{padding:18px;border-radius:22px}
+ .sticky{display:flex}
+ body{padding-bottom:88px}
+ .choice{flex-direction:column;align-items:stretch;text-align:center}
+}
+@media(max-width:760px) and (max-height:720px){
+ .hero .lead{display:none}
+ .hero h1{font-size:26px}
+ .kf{margin-top:10px}
+ .shot img{aspect-ratio:2/1;object-position:50% 35%}
+ .price b{font-size:38px}
+}
+@media(max-width:380px){
+ .kf b{font-size:14px}.kf span{padding:7px}
+ .price b{font-size:38px}.price span{font-size:13px}
+ .bens,.dl{grid-template-columns:minmax(0,1fr)}
+ .sticky b{font-size:19px}.sticky .btn{padding:0 16px}
+}
+
+/* hero gallery */
+.gal{position:relative;border-radius:28px;overflow:hidden;background:#ececec;box-shadow:0 40px 90px -30px rgba(0,0,0,.7)}
+.gtrack{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;scroll-behavior:smooth;scrollbar-width:none;-webkit-overflow-scrolling:touch;overscroll-behavior-x:contain}
+.gtrack::-webkit-scrollbar{display:none}
+.gslide{flex:0 0 100%;scroll-snap-align:center;scroll-snap-stop:always;position:relative;margin:0;cursor:zoom-in}
+.gslide img{width:100%;aspect-ratio:1/1;object-fit:contain;background:#ececec}
+.garr{position:absolute;top:50%;transform:translateY(-50%);width:46px;height:46px;border-radius:50%;border:0;background:rgba(4,20,23,.78);color:#fff;font-size:22px;font-weight:800;cursor:pointer;display:grid;place-items:center;z-index:2;transition:opacity .2s}
+.garr.p{left:12px}.garr.n{right:12px}
+.garr[disabled]{opacity:.3;cursor:default}
+.gal .tag{position:absolute;left:14px;bottom:14px;background:rgba(4,20,23,.86);color:#fff;font-weight:800;font-size:13px;padding:7px 12px;border-radius:12px;z-index:2;pointer-events:none}
+.gal .zoomi{position:absolute;right:12px;bottom:12px;width:40px;height:40px;border-radius:12px;background:rgba(4,20,23,.78);color:#fff;display:grid;place-items:center;font-size:18px;z-index:2;pointer-events:none}
+.gdots{display:flex;justify-content:center;gap:6px;margin-top:10px}
+.gdots button{width:8px;height:8px;padding:0;border:0;border-radius:99px;background:var(--line2);cursor:pointer;transition:width .25s var(--ease),background .25s;position:relative}
+.gdots button:before{content:"";position:absolute;inset:-10px -4px}
+.gdots button.on{width:22px;background:var(--teal)}
+.lbx{position:fixed;inset:0;z-index:100;background:rgba(2,10,12,.94);display:none;align-items:center;justify-content:center;padding:16px;touch-action:pan-y}
+.lbx.on{display:flex;animation:fadein .2s}
+@keyframes fadein{from{opacity:0}}
+.lbx img{max-width:100%;max-height:86vh;border-radius:16px;background:#ececec;object-fit:contain}
+.lbx .x{position:absolute;top:calc(12px + env(safe-area-inset-top));right:12px;width:48px;height:48px;border-radius:50%;border:0;background:rgba(255,255,255,.14);color:#fff;font-size:24px;cursor:pointer}
+.lbx .garr{background:rgba(255,255,255,.14)}
+.lbx .cnt{position:absolute;bottom:calc(16px + env(safe-area-inset-bottom));left:0;right:0;text-align:center;color:var(--mute);font-weight:700;font-size:14px}
+/* usage gallery */
+.use{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+.uc{margin:0;background:var(--s1);border:1px solid var(--line);border-radius:20px;overflow:hidden}
+.uc img{width:100%;aspect-ratio:5/3;object-fit:cover;transition:transform .5s var(--ease)}
+.uc:hover img{transform:scale(1.04)}
+.uc figcaption{padding:12px 14px 14px}
+.uc b{display:block;font-size:17px}
+.uc span{display:block;color:var(--mute);font-size:14.5px;line-height:1.4;margin-top:2px}
+/* CTA rows */
+.cta-row{margin-top:24px;display:flex;justify-content:center}
+.cta-row .btn{min-width:320px}
+@media(max-width:760px){
+ .gal{border-radius:22px}
+ .gslide img{aspect-ratio:16/11}
+ .garr{display:none}
+ .lbx .garr{display:grid}
+ .use{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+ .uc figcaption{padding:9px 10px 11px}.uc b{font-size:16px}.uc span{font-size:14.5px}
+ .cta-row .btn{width:100%;min-width:0;min-height:58px}
+}
+@media(max-width:760px) and (max-height:720px){.gslide img{aspect-ratio:2/1}}
+
+/* bundle chip */
+.bundle{position:relative;display:block;text-decoration:none;background:linear-gradient(135deg,#0b3138,#08252b);border:1.5px solid rgba(153,246,228,.35);border-radius:16px;padding:10px 40px 10px 14px;margin:0 0 14px;max-width:520px;color:var(--text);transition:border-color .2s,transform .15s var(--ease);-webkit-tap-highlight-color:transparent}
+.bundle:hover{border-color:var(--mint)}.bundle:active{transform:scale(.99)}
+.bundle .bt{display:block;font-weight:800;font-size:14px;color:var(--mint)}
+.bundle .bp{display:flex;align-items:baseline;flex-wrap:wrap;gap:4px 10px;margin-top:2px}
+.bundle .bp b{color:var(--hot2);font-size:19px;font-weight:800;white-space:nowrap}
+.bundle .bp s{color:var(--mute);font-size:14px}
+.bundle .bp em{font-style:normal;font-size:12.5px;font-weight:800;color:#042126;background:var(--mint);border-radius:7px;padding:1px 7px}
+.bundle .bg{display:block;font-size:13px;color:#cfe4e8;margin-top:3px;line-height:1.35}
+.bundle i{position:absolute;right:12px;top:50%;transform:translateY(-50%);font-style:normal;font-size:26px;color:var(--mint);font-weight:800}
+.hero h1 em{white-space:normal}
+@media(max-width:760px){
+ .hero h1{font-size:clamp(24px,6.6vw,29px);line-height:1.12}
+ .price{margin:4px 0 8px}
+ .bundle{margin-bottom:10px;padding:9px 38px 9px 12px}
+ .bundle .bp b{font-size:18px}
+ .bundle .bg{font-size:12.5px}
+}
+@media(max-width:760px) and (max-height:720px){.bundle .bg{display:none}.hero h1{font-size:23px}}
+
+@media(max-width:760px){
+ .hero{padding:10px 0 26px}
+ .hgrid{gap:10px}
+ .hero .lead{font-size:16px;line-height:1.4;margin-top:6px}
+ .kf{margin-top:10px}.kf span{padding:7px 9px}
+ .gslide img{aspect-ratio:16/9}
+ .gdots{margin-top:8px}
+ .price{margin:0 0 8px;align-items:center}.price b{font-size:40px}
+ .bundle{padding:8px 36px 8px 12px}
+ .bundle .bt{font-size:13.5px}
+ .bundle .bg{display:none}
+ .bundle .bt:after{content:" · таблетки + пам’ятка";color:#cfe4e8;font-weight:700}
+ .pay{margin-top:10px}
+}
+@media(max-width:760px) and (max-height:760px){
+ .hero .lead{display:none}
+ .gslide img{aspect-ratio:2/1}
+ .hero h1{font-size:23px}
+ .kf b{font-size:14px}
+}
+@media(max-width:760px) and (max-height:700px){
+ .kf span{flex-direction:row;align-items:center;gap:5px;padding:7px 8px;font-size:0}
+ .kf i{margin:0;font-size:13px}.kf b{font-size:13.5px}
+ .gslide img{aspect-ratio:9/4}
+ .price b{font-size:36px}
+}
+
+/* v6: compact hero */
+.btn.big{box-shadow:0 12px 30px -8px rgba(255,107,44,.8),0 0 28px -6px rgba(255,148,71,.55),inset 0 1px 0 rgba(255,255,255,.3);font-size:19px;letter-spacing:-.01em}
+.btn.big:active{transform:scale(.97);box-shadow:0 6px 16px -6px rgba(255,107,44,.9),0 0 18px -6px rgba(255,148,71,.6)}
+.sticky .btn{animation:none}
+.h-buy .bundle{margin:14px 0 0}
+.hero h1 em{white-space:nowrap}
+@media(max-width:760px){
+ .hero{padding:8px 0 24px}
+ .hgrid{gap:0}
+ .h-top{display:contents}
+ .hero .eyebrow{display:none}
+ .hero h1{order:1;font-size:clamp(26px,7.1vw,31px);line-height:1.1;margin:0}
+ .hero .lead{order:2;font-size:16px;line-height:1.4;margin:6px 0 10px;color:#d4e6ea}
+ .shotw{order:3}
+ .kf{order:4;margin:10px 0 0}
+ .h-buy{order:5}
+ .gslide img{aspect-ratio:16/10}
+ .price{margin:10px 0 8px;align-items:center}
+ .price b{font-size:40px}
+ .btn.big{width:100%;min-height:58px;font-size:18.5px;padding:0 16px}
+ .pay{margin-top:8px}
+ .h-buy .bundle{margin-top:12px}
+ .bundle .bg{display:block}
+ .bundle .bt:after{content:none}
+}
+@media(max-width:760px) and (max-height:760px){
+ .hero .lead{display:block;font-size:15px;margin:4px 0 8px}
+ .gslide img{aspect-ratio:2/1}
+ .hero h1{font-size:26px}
+ .kf{margin-top:8px}
+ .price{margin:8px 0 6px}.price b{font-size:36px}
+}
+@media(max-width:760px) and (max-height:700px){.hero .lead{display:none}.hero h1{margin-bottom:8px}}
+@media(max-width:370px){.btn.big{font-size:17px}.hero h1{font-size:25px}}
+
+/* referral */
+.ref{display:grid;grid-template-columns:1.1fr .9fr;gap:28px;align-items:center;background:linear-gradient(135deg,#0b3138,#071f24);border:1.5px solid rgba(153,246,228,.3);border-radius:26px;padding:28px}
+.ref h2 em{font-style:normal;color:var(--mint)}
+.rsteps{display:grid;gap:10px;margin:16px 0 0;padding:0;list-style:none;counter-reset:r}
+.rsteps li{display:grid;grid-template-columns:36px 1fr;gap:12px;align-items:start;font-size:16px}
+.rsteps li:before{counter-increment:r;content:counter(r);width:36px;height:36px;border-radius:11px;display:grid;place-items:center;font-weight:800;background:rgba(153,246,228,.12);color:var(--mint);border:1px solid rgba(153,246,228,.3)}
+.rwin{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.rwin div{background:rgba(4,20,23,.55);border:1px solid var(--line2);border-radius:18px;padding:16px;text-align:center}
+.rwin b{display:block;font-size:30px;font-weight:800;color:var(--hot2);line-height:1.1}
+.rwin span{display:block;font-size:14px;color:var(--mute);margin-top:4px}
+.rwin div:first-child b{color:var(--mint)}
+.rnote{font-size:14px;color:var(--mute);margin-top:14px}
+.ref details{background:transparent;border:1px solid var(--line2);margin:14px 0 0}
+.ref details p{font-size:14px}.conds{padding:0 0 6px}.conds p{padding:0 18px 10px}.conds b{color:var(--text)}
+.refban{display:none;align-items:center;gap:10px;background:rgba(153,246,228,.12);border:1px solid rgba(153,246,228,.4);color:var(--mint);font-weight:800;font-size:15px;border-radius:14px;padding:10px 14px;margin:0 0 14px}
+.refban.on{display:flex}
+.rchk{position:relative;display:flex;align-items:center;gap:12px;min-height:52px;padding:10px 14px;border:1.5px solid var(--line2);border-radius:14px;cursor:pointer;font-weight:800;font-size:16px;-webkit-tap-highlight-color:transparent;transition:border-color .15s,background .15s}
+.rchk input{position:absolute;opacity:0;width:1px;height:1px}
+.rchk .box{width:24px;height:24px;flex:none;border-radius:7px;border:2px solid var(--mute);display:grid;place-items:center;transition:background .15s,border-color .15s}
+.rchk b{color:var(--mint)}
+.rchk input:checked~.box{background:var(--teal);border-color:var(--teal)}
+.rchk input:checked~.box:after{content:"✓";color:#042126;font-weight:800;font-size:15px}
+.rchk:has(input:checked){border-color:var(--teal);background:rgba(45,212,191,.08)}
+.rchk input:focus-visible~.box{box-shadow:0 0 0 4px rgba(45,212,191,.3)}
+.rfld{margin-top:10px}
+.rfld{display:none}.rfld.on{display:block}
+.total .disc{display:none;color:var(--mint);font-size:13px;font-weight:800}
+.total.hasdisc .disc{display:block}
+@media(max-width:760px){
+ .ref{grid-template-columns:minmax(0,1fr);padding:20px;gap:18px;border-radius:22px}
+ .rwin b{font-size:26px}
+}
+@media (prefers-reduced-motion:reduce){*,*:before,*:after{animation:none!important;transition:none!important}.rv{opacity:1;transform:none}html{scroll-behavior:auto}}
+</style>
+<script>
+!function(f,b,e,v,n,t,s){if(f.fbq)return;n=f.fbq=function(){n.callMethod?n.callMethod.apply(n,arguments):n.queue.push(arguments)};if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';n.queue=[];t=b.createElement(e);t.async=!0;t.src=v;s=b.getElementsByTagName(e)[0];s.parentNode.insertBefore(t,s)}(window,document,'script','https://connect.facebook.net/en_US/fbevents.js');
+fbq('init','3534370873396763');fbq('track','PageView');
+fbq('track','ViewContent',{content_name:'Пароочисник 2500 Вт',content_type:'product',value:1490,currency:'UAH'});
+</script>
+<noscript><img height="1" width="1" style="display:none" src="https://www.facebook.com/tr?id=3534370873396763&ev=PageView&noscript=1" alt=""></noscript>
+</head>
+<body>
+
+<div class="strip" aria-hidden="true"><div>
+ <span>🍳 Плита й духовка</span><span>🧱 Шви плитки</span><span>🚿 Сантехніка</span><span>🪟 Вікна</span><span>🛋️ Диван</span><span>🚗 Салон авто</span><span>🌀 Витяжка</span><span>🎁 Подарунки до набору з 2 шт</span>
+ <span>🍳 Плита й духовка</span><span>🧱 Шви плитки</span><span>🚿 Сантехніка</span><span>🪟 Вікна</span><span>🛋️ Диван</span><span>🚗 Салон авто</span><span>🌀 Витяжка</span><span>🎁 Подарунки до набору з 2 шт</span>
+</div></div>
+<div class="garland" id="garland" aria-hidden="true"></div>
+
+<div class="hdr"><div class="wrap">
+ <a class="logo" href="#top"><i>♨</i>ПАРООЧИСНИК</a>
+ <a class="cta" href="#order"><span>1 490 ₴ · оплата при отриманні</span><b>Замовити</b></a>
+</div></div>
+
+<!-- 1. HERO -->
+<header class="hero" id="top">
+ <div class="snow" id="snow" aria-hidden="true"></div>
+ <div class="wrap hgrid">
+  <div class="htext">
+   <div class="h-top">
+    <span class="eyebrow">Пароочисник 2500 Вт</span>
+    <h1 id="hT">Жир, нагар та брудні шви? <em>Гаряча пара</em> допоможе!</h1>
+    <p class="lead" id="hS">Пароочисник 2500 Вт з 8 насадками допомагає видаляти складні забруднення без агресивної побутової хімії.</p>
+    <div class="kf"><span><i>⚡</i><b>2500 Вт</b>потужність</span><span><i>🧰</i><b>8 насадок</b>у комплекті</span><span><i>🔥</i><b>до 105 °C</b>пара</span></div>
+   </div>
+   <div class="h-buy">
+    <div class="price"><b>1 490 ₴</b><span>за 1 пароочисник<br>повний комплект</span></div>
+    <a class="btn big" href="#order" id="heroCta">Замовити зараз — 1 490 грн</a>
+    <div class="pay"><span>💳 Оплата при отриманні</span><span>📦 Огляд перед оплатою</span></div>
+    <a class="bundle" href="#order" id="bundle" data-setpack="2"><span class="bt">🎁 Собі й мамі — з подарунками</span><span class="bp"><b>2 шт — 2 700 ₴</b><s>2 980 ₴</s><em>−280 ₴</em></span><span class="bg">Таблетки для пральної машини + пам’ятка українською</span><i aria-hidden="true">›</i></a>
+   </div>
+  </div>
+  <div class="shotw"><div class="gal" id="gal" aria-roledescription="галерея" aria-label="Фото пароочисника">
+   <div class="gtrack" id="gtrack"><figure class="gslide" data-i="0"><img src="g2_s.webp" srcset="g2_s.webp 640w, g2.webp 900w" sizes="(max-width:760px) 100vw, 520px" width="900" height="900" alt="Пароочисник у руці — пістолет і шланг" fetchpriority="high" decoding="async"></figure><figure class="gslide" data-i="1"><img src="g1_s.webp" srcset="g1_s.webp 640w, g1.webp 900w" sizes="(max-width:760px) 100vw, 520px" width="900" height="900" alt="Пароочисник 2500 Вт зі шлангом і пістолетом" loading="lazy" decoding="async"></figure><figure class="gslide" data-i="2"><img src="g3_s.webp" srcset="g3_s.webp 640w, g3.webp 900w" sizes="(max-width:760px) 100vw, 520px" width="900" height="900" alt="Корпус пароочисника з ручкою" loading="lazy" decoding="async"></figure><figure class="gslide" data-i="3"><img src="g4_s.webp" srcset="g4_s.webp 640w, g4.webp 900w" sizes="(max-width:760px) 100vw, 520px" width="900" height="900" alt="Комплект: пароочисник, насадки, подовжувач" loading="lazy" decoding="async"></figure><figure class="gslide" data-i="4"><img src="g5_s.webp" srcset="g5_s.webp 640w, g5.webp 900w" sizes="(max-width:760px) 100vw, 520px" width="900" height="900" alt="Комплектація в коробці" loading="lazy" decoding="async"></figure><figure class="gslide" data-i="5"><img src="g6_s.webp" srcset="g6_s.webp 640w, g6.webp 900w" sizes="(max-width:760px) 100vw, 520px" width="900" height="900" alt="Пістолет пароочисника зі шлангом" loading="lazy" decoding="async"></figure></div>
+   <button class="garr p" type="button" aria-label="Попереднє фото">‹</button><button class="garr n" type="button" aria-label="Наступне фото">›</button>
+   <span class="tag">Бак 1,2 л · шланг 2,2 м</span><span class="zoomi" aria-hidden="true">⤢</span>
+  </div><div class="gdots" id="gdots"></div></div>
+ </div>
+</header>
+
+<!-- 2. DEMO VIDEO -->
+<section class="alt" id="video">
+ <div class="wrap vgrid">
+  <div class="rv">
+   <div class="vid" id="demo">
+    <video data-src="video_reklama.mp4" poster="video_reklama.webp" muted loop playsinline preload="none" width="540" height="960" aria-label="Відео: як працює пароочисник"></video>
+    <button class="play" type="button" aria-label="Відтворити відео"><span>▶</span><em>Дивіться, як це працює · 15 с</em></button>
+    <button class="snd" type="button" aria-label="Увімкнути звук">🔇 Звук</button>
+   </div>
+   <div class="cap">Відео-ілюстрація</div>
+  </div>
+  <div>
+   <span class="eyebrow">Як це працює</span>
+   <h2>Три кроки — і кухня блищить</h2>
+   <div class="steps">
+    <div class="step"><i>1</i><div><h3>Налийте воду</h3><p>До 1,2 л — краще фільтровану, менше накипу.</p></div></div>
+    <div class="step"><i>2</i><div><h3>Зачекайте 30 секунд</h3><p>Індикатор покаже, що пара готова.</p></div></div>
+    <div class="step"><i>3</i><div><h3>Обробіть і витріть</h3><p>Оберіть насадку, пройдіться парою — бруд знімається серветкою.</p></div></div>
+   </div>
+   <a class="btn full" href="#order">Замовити зараз →</a>
+  </div>
+ </div>
+</section>
+
+<!-- 3. BEFORE / AFTER -->
+<section id="ba">
+ <div class="wrap">
+  <span class="eyebrow">До та після</span>
+  <h2>Різниця, яку видно одразу</h2>
+  <p class="sub">Оберіть поверхню і пересуньте повзунок пальцем.</p>
+  <div class="tabs" role="tablist">
+   <button class="tab on" type="button" data-i="0">🍳 Плита</button>
+   <button class="tab" type="button" data-i="1">🧱 Шви плитки</button>
+   <button class="tab" type="button" data-i="2">🚿 Сантехніка</button>
+   <button class="tab" type="button" data-i="3">🔥 Скло духовки</button>
+  </div>
+  <div class="bawrap">
+   <div class="cmp" id="cmp" style="--x:50%">
+    <img class="aft" src="ba_stove_after.webp" width="480" height="600" alt="Після очищення парою" loading="lazy" decoding="async">
+    <img class="bef" src="ba_stove_before.webp" width="480" height="600" alt="До очищення" loading="lazy" decoding="async">
+    <span class="bar"></span><span class="knob">⇆</span>
+    <span class="lb l">До</span><span class="lb r">Після</span>
+    <input type="range" min="0" max="100" value="50" aria-label="Повзунок до/після">
+   </div>
+   <div class="bainfo">
+    <h3 id="baT">Жирна кухонна плита</h3>
+    <p id="baD">Латунна щітка + пара: пригорілий жир розм’якшується, лишається витерти серветкою.</p>
+    <span class="hint">👆 Тягніть повзунок вліво-вправо</span>
+    <p class="note">Ілюстрація: кадри з рекламного відео (створено за допомогою AI). Результат залежить від того, наскільки старий бруд.</p>
+   </div>
+  </div>
+  <div class="cta-row"><a class="btn" href="#order">Замовити зараз →</a></div>
+ </div>
+</section>
+
+<!-- 4. BENEFITS -->
+<section class="alt">
+ <div class="wrap">
+  <span class="eyebrow">Переваги</span>
+  <h2>Чому пара, а не губка</h2>
+  <div class="bens" style="margin-top:18px">
+   <div class="ben rv"><i>🌿</i><h3>Без хімії</h3><p>Тільки вода. Без різкого запаху — безпечніше, коли вдома діти й тварини.</p></div>
+   <div class="ben rv"><i>⏱️</i><h3>Менше тертя</h3><p>Пара розм’якшує жир і наліт — ви просто витираєте.</p></div>
+   <div class="ben rv"><i>🔥</i><h3>До 105 °C</h3><p>Гаряча пара під тиском 3 бар дістає бруд зі швів і щілин.</p></div>
+   <div class="ben rv"><i>🏠</i><h3>Для всього дому</h3><p>Кухня, ванна, вікна, текстиль і салон авто — 8 насадок.</p></div>
+  </div>
+  <div class="cta-row"><a class="btn" href="#order">Замовити зараз →</a></div>
+ </div>
+</section>
+
+<!-- 5. VS -->
+<section>
+ <div class="wrap">
+  <span class="eyebrow">Порівняйте</span>
+  <h2>Звичайне прибирання чи пара?</h2>
+  <div class="vs rv" style="margin-top:18px">
+   <div class="bad"><h3>Як зазвичай</h3><ul><li>Довго терти жир на плиті губкою</li><li>Шви плитки — щіткою на колінах</li><li>Засоби з різким запахом</li><li>Окремі засоби для кухні, ванни, скла</li></ul></div>
+   <div class="good"><h3>З пароочисником</h3><ul><li>Пара розм’якшує жир — лишається витерти</li><li>Точкове сопло дістає бруд зі швів</li><li>Тільки вода, без хімії</li><li>Один прилад і насадки на весь дім</li></ul></div>
+  </div>
+ </div>
+</section>
+
+<!-- USAGE GALLERY -->
+<section class="alt" id="use">
+ <div class="wrap">
+  <span class="eyebrow">Де знадобиться</span>
+  <h2>Один пароочисник — безліч можливостей</h2>
+  <p class="sub">Кухня, ванна, вікна, меблі та авто — під кожну поверхню є своя насадка.</p>
+  <div class="use"><figure class="uc rv"><img src="use_stove.webp" width="720" height="432" alt="Кухонна плита — очищення жиру та нагару" loading="lazy" decoding="async"><figcaption><b>Кухонна плита</b><span>Очищення жиру та нагару</span></figcaption></figure><figure class="uc rv"><img src="use_tile.webp" width="720" height="432" alt="Шви плитки — забруднення у важкодоступних місцях" loading="lazy" decoding="async"><figcaption><b>Шви плитки</b><span>Забруднення у важкодоступних місцях</span></figcaption></figure><figure class="uc rv"><img src="use_tap.webp" width="720" height="432" alt="Сантехніка — крани та вапняний наліт" loading="lazy" decoding="async"><figcaption><b>Сантехніка</b><span>Крани та вапняний наліт</span></figcaption></figure><figure class="uc rv"><img src="use_window.webp" width="720" height="432" alt="Вікна — скло та дзеркала" loading="lazy" decoding="async"><figcaption><b>Вікна</b><span>Скло та дзеркала</span></figcaption></figure><figure class="uc rv"><img src="use_car.webp" width="720" height="432" alt="Салон авто — сумісні поверхні та оббивка" loading="lazy" decoding="async"><figcaption><b>Салон авто</b><span>Сумісні поверхні та оббивка</span></figcaption></figure><figure class="uc rv"><img src="use_oven.webp" width="720" height="432" alt="Духовка — жир і забруднення" loading="lazy" decoding="async"><figcaption><b>Духовка</b><span>Жир і забруднення</span></figcaption></figure></div>
+  <p class="note">Ілюстративні зображення — показують, як використовувати прилад, а не результати тестування.</p>
+  <div class="cta-row"><a class="btn" href="#order">Хочу такий пароочисник →</a></div>
+ </div>
+</section>
+
+<!-- 6. NOZZLES -->
+<section>
+ <div class="wrap">
+  <span class="eyebrow">Комплектація · 8 насадок</span>
+  <h2>Насадка під кожен вид бруду</h2>
+  <p class="sub">Усе вже в коробці — нічого не треба докуповувати.</p>
+  <div class="noz">
+   <div class="nz rv"><img src="n_soplo.webp" width="410" height="226" alt="Точкове сопло" loading="lazy" decoding="async"><div><h3>Точкове сопло</h3><p>Тонкий струмінь пари у щілини й шви.</p><small>Шви плитки, ручки плити, злив</small></div></div>
+   <div class="nz rv"><img src="n_latun.webp" width="410" height="226" alt="Латунна щітка" loading="lazy" decoding="async"><div><h3>Латунна щітка</h3><p>Для пригорілого й застарілого бруду.</p><small>Решітки плити, колісні диски</small></div></div>
+   <div class="nz rv"><img src="n_mala.webp" width="410" height="226" alt="Мала щітка" loading="lazy" decoding="async"><div><h3>Мала щітка</h3><p>М’яка, для делікатних поверхонь.</p><small>Змішувачі, витяжка, рами вікон</small></div></div>
+   <div class="nz rv"><img src="n_velyka.webp" width="410" height="226" alt="Велика щітка" loading="lazy" decoding="async"><div><h3>Велика щітка</h3><p>Швидко обробляє великі площі.</p><small>Плитка, фартух, ванна</small></div></div>
+   <div class="nz rv"><img src="n_skrebok.webp" width="410" height="226" alt="Скребок для скла" loading="lazy" decoding="async"><div><h3>Скребок для скла</h3><p>Знімає розм’якшений бруд і воду.</p><small>Вікна, дзеркала, скло духовки</small></div></div>
+   <div class="nz rv"><img src="n_chokhol.webp" width="410" height="226" alt="Насадка з чохлом" loading="lazy" decoding="async"><div><h3>Насадка з чохлом</h3><p>М’яка пара для тканини.</p><small>Диван, крісла, матрац</small></div></div>
+  </div>
+  <p class="note">➕ У комплекті також подовжувач — щоб дістати за плиту, під раковину і до верхніх полиць.</p>
+  <div class="cta-row"><a class="btn" href="#order">Замовити зараз →</a></div>
+ </div>
+</section>
+
+<!-- 7. UNBOXING -->
+<section class="alt">
+ <div class="wrap box">
+  <div class="rv"><div class="vid"><video src="rozpakovka.mp4" poster="poster.webp" controls playsinline preload="none" width="396" height="720" aria-label="Відео розпаковки пароочисника"></video></div><div class="cap">Реальна розпаковка</div></div>
+  <div>
+   <span class="eyebrow">Що в коробці</span>
+   <h2>Повний комплект з першого дня</h2>
+   <p class="mute">Огляньте все на Новій пошті перед оплатою.</p>
+   <div class="inbox">
+    <div>Пароочисник<span>2500 Вт, бак 1,2 л</span></div>
+    <div>Шланг з пістолетом<span>2,2 м</span></div>
+    <div>8 насадок<span>щітки, сопло, скребок, чохол</span></div>
+    <div>Подовжувач<span>для важкодоступних місць</span></div>
+    <div>Кабель живлення<span>220 В</span></div>
+    <div>Інструкція<span>у комплекті</span></div>
+   </div>
+   <div class="cta-row" style="justify-content:flex-start"><a class="btn" href="#order">Замовити зараз →</a></div>
+  </div>
+ </div>
+</section>
+
+<!-- 8. SPECS -->
+<section>
+ <div class="wrap">
+  <span class="eyebrow">Характеристики</span>
+  <h2>Цифри без прикрас</h2>
+  <div class="specs" style="margin-top:18px">
+   <div class="spec"><span>Потужність</span><b>2500 Вт</b></div>
+   <div class="spec"><span>Об’єм бака</span><b>1,2 л</b></div>
+   <div class="spec"><span>Тиск пари</span><b>3 бар</b></div>
+   <div class="spec"><span>Температура</span><b>до 105 °C</b></div>
+   <div class="spec"><span>Нагрівання</span><b>≈ 30 с</b></div>
+   <div class="spec"><span>Шланг</span><b>2,2 м</b></div>
+   <div class="spec"><span>Насадки</span><b>8 шт</b></div>
+   <div class="spec"><span>Живлення</span><b>220 В</b></div>
+  </div>
+ </div>
+</section>
+
+<!-- 9. PACKS -->
+<section class="alt" id="packs">
+ <div class="wrap">
+  <span class="eyebrow">Оберіть комплект</span>
+  <h2>Більше штук — нижча ціна</h2>
+  <p class="sub">Собі й мамі на свята: з 2 штук ціна за штуку нижча і подарунки до набору.</p>
+  <div class="packs" role="radiogroup" aria-label="Вибір комплекту">
+   <div class="pk sel" data-pack="1" role="radio" tabindex="0" aria-checked="true">
+    <div class="im"><img src="pack1.webp" width="640" height="400" alt="1 пароочисник" loading="lazy" decoding="async"></div>
+    <div class="body">
+     <div class="top"><span class="t">Для себе</span><span class="radio"></span></div>
+     <h3>1 пароочисник</h3>
+     <div class="pp"><b>1 490 ₴</b></div>
+     <div class="per"><span>1 490 ₴ за шт</span></div>
+     <ul><li>Пароочисник 2500 Вт</li><li>8 насадок і подовжувач</li><li class="n">Без подарунків</li></ul>
+     <span class="pick">Обрано</span>
+    </div>
+   </div>
+   <div class="pk rec" data-pack="2" role="radio" tabindex="0" aria-checked="false">
+    <span class="badge">⭐ Рекомендуємо</span>
+    <div class="im"><img src="pack2.webp" width="640" height="400" alt="2 пароочисники" loading="lazy" decoding="async"></div>
+    <div class="body">
+     <div class="top"><span class="t">Собі й мамі</span><span class="radio"></span></div>
+     <h3>2 пароочисники</h3>
+     <div class="pp"><b>2 700 ₴</b><s>2 980 ₴</s></div>
+     <div class="per"><span>1 350 ₴ за шт</span><span class="sv">економія 280 ₴</span></div>
+     <ul><li>Два повні комплекти</li><li class="gf">Таблетки для пральної машини, 12 шт</li><li class="gf">Пам’ятка: 20 місць, які відмиє пара</li></ul>
+     <span class="pick">Обрати</span>
+    </div>
+   </div>
+   <div class="pk" data-pack="3" role="radio" tabindex="0" aria-checked="false">
+    <span class="badge b2">💰 Найнижча ціна за шт</span>
+    <div class="im"><img src="pack3.webp" width="640" height="400" alt="3 пароочисники" loading="lazy" decoding="async"></div>
+    <div class="body">
+     <div class="top"><span class="t">Для всієї родини</span><span class="radio"></span></div>
+     <h3>3 пароочисники</h3>
+     <div class="pp"><b>3 750 ₴</b><s>4 470 ₴</s></div>
+     <div class="per"><span>1 250 ₴ за шт</span><span class="sv">економія 720 ₴</span></div>
+     <ul><li>Три повні комплекти</li><li class="gf">Таблетки для пральної машини, 12 шт</li><li class="gf">Пам’ятка: 20 місць, які відмиє пара</li></ul>
+     <span class="pick">Обрати</span>
+    </div>
+   </div>
+  </div>
+  <div class="choice rv"><div><small>Ваш вибір</small><b id="chT">1 шт — 1 490 ₴</b></div><a class="btn" href="#order">Оформити замовлення →</a></div>
+  <div class="gifts rv"><img src="gift_tabs.webp" width="300" height="291" alt="Таблетки для чищення пральної машини" loading="lazy" decoding="async"><p><b>Подарунки до комплектів з 2 і 3 шт:</b> 12 таблеток для чищення пральної машини (кладемо в посилку) і пам’ятка українською — надішлемо у Viber/Telegram.</p></div>
+  <p class="note">Закреслена ціна — вартість такої ж кількості по 1 490 ₴ за штуку.</p>
+ </div>
+</section>
+
+<!-- 10. DELIVERY & PAYMENT -->
+<section>
+ <div class="wrap">
+  <span class="eyebrow">Доставка та оплата</span>
+  <h2>Платите, тільки коли побачили</h2>
+  <div class="dl" style="margin-top:18px">
+   <div class="d rv"><i>📞</i><h3>Дзвінок менеджера</h3><p>Підтвердимо замовлення і відділення Нової пошти.</p></div>
+   <div class="d rv"><i>🚚</i><h3>Нова пошта</h3><p>Відправка зазвичай за 1–4 робочі дні, доставка 1–3 дні. Вартість — за тарифом НП.</p></div>
+   <div class="d rv"><i>📦</i><h3>Огляд перед оплатою</h3><p>Відкриваєте посилку на пошті й перевіряєте комплект.</p></div>
+   <div class="d rv"><i>💳</i><h3>Оплата при отриманні</h3><p>Без передоплати. Повернення — 14 днів за законом.</p></div>
+  </div>
+ </div>
+</section>
+
+<!-- REFERRAL -->
+<section id="friend">
+ <div class="wrap">
+  <div class="ref rv">
+   <div>
+    <span class="eyebrow">Акція «Приведи друга»</span>
+    <h2>Порадьте пароочисник — <em>отримайте 100 ₴ на карту</em></h2>
+    <p class="mute">А ваш друг отримає 100 ₴ знижки на будь-який набір.</p>
+    <ol class="rsteps">
+     <li>Отримайте свій пароочисник і спробуйте його вдома.</li>
+     <li>Скажіть другу свій номер телефону.</li>
+     <li>Друг під час замовлення ставить галочку «Мені порадив друг» і вводить ваш номер — і отримує знижку 100 ₴.</li>
+     <li>Через 3 дні після того, як друг забере посилку, ми надсилаємо вам 100 ₴ на карту.</li>
+    </ol>
+   </div>
+   <div>
+    <div class="rwin"><div><b>+100 ₴</b><span>вам на карту</span></div><div><b>−100 ₴</b><span>другу на замовлення</span></div></div>
+    <p class="rnote">Друзів може бути скільки завгодно — 100 ₴ за кожного, хто забрав посилку.</p>
+    <details><summary>Умови акції</summary><div class="conds">
+     <p><b>Хто може порадити.</b> Будь-хто, хто вже купив у нас пароочисник і забрав посилку.</p>
+     <p><b>Як друг отримує знижку.</b> Під час замовлення на сайті друг ставить галочку «Мені порадив друг» і вводить ваш номер телефону. Знижка — 100 ₴ на одне замовлення будь-якого набору. Друг має бути новим покупцем: вказати власний номер не можна.</p>
+     <p><b>Коли ви отримуєте 100 ₴.</b> Через 3 дні після того, як друг забере й оплатить посилку на Новій пошті. Якщо друг відмовився від посилки або повернув товар — бонус не нараховується.</p>
+     <p><b>Як отримати виплату.</b> Менеджер напише вам у Viber або Telegram і попросить номер карти. На сайті вводити карту не потрібно.</p>
+     <p><b>Скільки друзів.</b> Без обмежень — 100 ₴ за кожного друга, який забрав посилку.</p>
+     <p><b>Інше.</b> Знижка від друга не поєднується з іншими знижками. Ми можемо змінити або завершити акцію, попередивши про це на сайті; бонуси за вже оформлені замовлення збережуться.</p>
+    </div></details>
+   </div>
+  </div>
+ </div>
+</section>
+
+<!-- 11. ORDER -->
+<section class="order" id="order">
+ <div class="wrap ogrid">
+  <div>
+   <span class="eyebrow" style="color:var(--hot2)">Оформлення за 30 секунд</span>
+   <h2>Залиште ім’я і телефон</h2>
+   <p class="mute">Менеджер передзвонить, підтвердить замовлення і уточнить відділення Нової пошти.</p>
+   <div class="olist"><span>Без передоплати</span><span>Огляд перед оплатою</span><span>14 днів на повернення</span></div>
+  </div>
+  <form class="form" id="f" novalidate>
+   <div class="fields">
+    <div class="refban" id="refban">🎁 Вас запросив друг — знижка 100 ₴ на замовлення</div>
+    <input type="text" name="website" tabindex="-1" autocomplete="off" aria-hidden="true" class="hp">
+    <div class="fld">
+     <label class="l" for="fn">Ім’я</label>
+     <input id="fn" type="text" name="name" autocomplete="name" placeholder="Олена" enterkeyhint="next" maxlength="60">
+     <div class="msg" id="mn">Введіть ім’я (мінімум 2 літери)</div>
+    </div>
+    <div class="fld">
+     <label class="l" for="fp">Телефон</label>
+     <input id="fp" type="tel" name="phone" inputmode="tel" autocomplete="tel" placeholder="067 123 45 67" enterkeyhint="done" maxlength="19">
+     <div class="msg" id="mp">Перевірте номер: 10 цифр, наприклад 067 123 45 67</div>
+    </div>
+    <div class="fld" id="rwrap">
+     <label class="rchk" for="rtog"><input type="checkbox" id="rtog"><span class="box" aria-hidden="true"></span><span>👥 Мені порадив друг <b>(−100 ₴)</b></span></label>
+     <div class="rfld" id="rfld">
+      <label class="l" for="fr">Введіть номер телефону друга</label>
+      <input id="fr" type="tel" name="ref" inputmode="tel" autocomplete="off" placeholder="067 000 00 00" maxlength="19">
+      <div class="msg" id="mr">Перевірте номер друга (10 цифр) — і він не може збігатися з вашим</div>
+     </div>
+    </div>
+    <span class="l">Комплект</span>
+    <div class="opts" role="radiogroup">
+     <label class="opt on"><input type="radio" name="pack" value="1" checked><span class="dot"></span><span class="tx">1 шт<small>1 490 ₴ за шт</small></span><span class="pr">1 490 ₴</span></label>
+     <label class="opt"><span class="hit">рекомендуємо</span><input type="radio" name="pack" value="2"><span class="dot"></span><span class="tx">2 шт · 1 350 ₴/шт<small>🎁 таблетки + пам’ятка · −280 ₴</small></span><span class="pr">2 700 ₴</span></label>
+     <label class="opt"><input type="radio" name="pack" value="3"><span class="dot"></span><span class="tx">3 шт · 1 250 ₴/шт<small>🎁 таблетки + пам’ятка · −720 ₴</small></span><span class="pr">3 750 ₴</span></label>
+    </div>
+    <div class="total" id="totbox"><span>До сплати при отриманні<small id="totQ">1 шт · + доставка за тарифом НП</small><em class="disc" id="totD">−100 ₴ знижка від друга</em></span><b id="tot">1 490 ₴</b></div>
+    <div class="ferr" id="ferr">Не вдалося надіслати заявку. Перевірте інтернет і спробуйте ще раз.</div>
+    <button class="btn full" type="submit" id="sb">Підтвердити замовлення →</button>
+    <p class="fine">Натискаючи кнопку, ви погоджуєтесь на обробку даних для оформлення замовлення.</p>
+   </div>
+   <div class="ok" role="status" aria-live="polite"><div class="ic">✓</div><b>Заявку прийнято!</b><p class="mute" id="okt"></p></div>
+  </form>
+ </div>
+</section>
+
+<!-- 12. FAQ -->
+<section>
+ <div class="wrap" style="max-width:820px">
+  <span class="eyebrow">Питання</span>
+  <h2 style="margin-bottom:18px">Часті запитання</h2>
+  <details><summary>Чи можна наливати воду з-під крана?</summary><p>Можна, але краще фільтровану або дистильовану — так утворюється менше накипу й прилад служить довше.</p></details>
+  <details><summary>Чи впорається зі старим жиром?</summary><p>Пара розм’якшує навіть застарілий жир. Для дуже старого нальоту обробіть місце кілька разів і пройдіться латунною щіткою.</p></details>
+  <details><summary>Чи не пошкодить ламінат і меблі?</summary><p>Не тримайте пару довго в одному місці на ламінаті, лакованому дереві й тонкому пластику. Детальні поради — у пам’ятці.</p></details>
+  <details><summary>Скільки працює на одному баку?</summary><p>Приблизно 20–30 хвилин безперервної роботи — вистачає на кухню або ванну.</p></details>
+  <details><summary>Як оплатити?</summary><p>При отриманні на Новій пошті, після огляду. Передоплата не потрібна.</p></details>
+  <details><summary>Коли відправите?</summary><p>Після телефонного підтвердження — зазвичай протягом 1–4 робочих днів. Далі Нова пошта доставляє за 1–3 дні. Точну дату менеджер скаже під час дзвінка.</p></details>
+ </div>
+</section>
+
+<div class="lbx" id="lbx" role="dialog" aria-modal="true" aria-label="Фото пароочисника"><button class="x" type="button" aria-label="Закрити">✕</button><button class="garr p" type="button" aria-label="Попереднє">‹</button><img alt=""><button class="garr n" type="button" aria-label="Наступне">›</button><div class="cnt"></div></div>
+<div class="sticky" id="st"><div><b id="stp">1 490 ₴</b><small id="sts">2 шт — 1 350 ₴/шт + 🎁</small></div><a class="btn" href="#order">Замовити</a></div>
+
+<script>
+(function(){
+const ORDER_ENDPOINT = "/.netlify/functions/order";
+const PR={"1":1490,"2":2700,"3":3750},QTY={"1":1,"2":2,"3":3};
+const fmt=n=>String(n).replace(/\B(?=(\d{3})+(?!\d))/g,' ');
+const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)];
+const track=(ev,p)=>{try{window.fbq&&fbq('track',ev,p||{});}catch(_){}};
+
+/* UTM: зберігаємо з URL на час сесії */
+const UK=['utm_source','utm_medium','utm_campaign','utm_content','utm_term','fbclid'];
+let utm={};try{utm=JSON.parse(sessionStorage.getItem('utm')||'{}');}catch(_){}
+const qs=new URLSearchParams(location.search);UK.forEach(k=>{if(qs.get(k))utm[k]=qs.get(k);});
+try{sessionStorage.setItem('utm',JSON.stringify(utm));}catch(_){}
+/* заголовок під рекламний креатив: ?offer=time|water|universal */
+const OFF={time:['Менше прибирання — <em>більше часу для себе</em>','Гаряча пара допомагає видаляти жир, нагар та забруднення без виснажливого тертя.'],
+ water:['Тільки вода і пара. <em>Жодної зайвої хімії</em>','Прибирайте різні поверхні вдома за допомогою гарячої пари.'],
+ universal:['Один прилад <em>замість 8 засобів</em> для прибирання','8 насадок для кухні, ванної кімнати, вікон, меблів та автомобіля.']};
+let offer=(qs.get('offer')||'').toLowerCase();try{if(OFF[offer])sessionStorage.setItem('offer',offer);else offer=sessionStorage.getItem('offer')||'';}catch(_){}
+if(OFF[offer]){$('#hT').innerHTML=OFF[offer][0];$('#hS').textContent=OFF[offer][1];utm.offer=offer;}
+
+/* фотогалерея першого екрана */
+(function(){const tr=$('#gtrack'),sl=[...tr.children],dots=$('#gdots'),gp=$('#gal .garr.p'),gn=$('#gal .garr.n');let cur=0;
+ sl.forEach((_,i)=>{const b=document.createElement('button');b.type='button';b.setAttribute('aria-label','Фото '+(i+1));b.addEventListener('click',()=>go(i));dots.appendChild(b);});
+ const db=[...dots.children];
+ function mark(i){cur=i;db.forEach((d,k)=>d.classList.toggle('on',k===i));gp.disabled=i===0;gn.disabled=i===sl.length-1;}
+ function go(i){i=Math.max(0,Math.min(sl.length-1,i));tr.scrollTo({left:sl[i].offsetLeft,behavior:'smooth'});mark(i);}
+ let t;tr.addEventListener('scroll',()=>{clearTimeout(t);t=setTimeout(()=>mark(Math.round(tr.scrollLeft/tr.clientWidth)),60);},{passive:true});
+ gp.addEventListener('click',()=>go(cur-1));gn.addEventListener('click',()=>go(cur+1));
+ tr.addEventListener('keydown',e=>{if(e.key==='ArrowRight')go(cur+1);if(e.key==='ArrowLeft')go(cur-1);});tr.tabIndex=0;
+ mark(0);
+ /* збільшення */
+ const lb=$('#lbx'),li=lb.querySelector('img'),lc=lb.querySelector('.cnt');let k=0,sx=0;
+ function show(i){k=(i+sl.length)%sl.length;const im=sl[k].querySelector('img');li.src=im.srcset.split(', ').pop().split(' ')[0];li.alt=im.alt;lc.textContent=(k+1)+' / '+sl.length;}
+ function open(i){show(i);lb.classList.add('on');document.body.style.overflow='hidden';}
+ function close(){lb.classList.remove('on');document.body.style.overflow='';go(k);}
+ sl.forEach((f,i)=>f.addEventListener('click',()=>open(i)));
+ lb.querySelector('.x').addEventListener('click',close);
+ lb.querySelector('.garr.p').addEventListener('click',e=>{e.stopPropagation();show(k-1);});
+ lb.querySelector('.garr.n').addEventListener('click',e=>{e.stopPropagation();show(k+1);});
+ lb.addEventListener('click',e=>{if(e.target===lb)close();});
+ lb.addEventListener('touchstart',e=>{sx=e.touches[0].clientX;},{passive:true});
+ lb.addEventListener('touchend',e=>{const dx=e.changedTouches[0].clientX-sx;if(Math.abs(dx)>50)show(k+(dx<0?1:-1));},{passive:true});
+ addEventListener('keydown',e=>{if(!lb.classList.contains('on'))return;if(e.key==='Escape')close();if(e.key==='ArrowRight')show(k+1);if(e.key==='ArrowLeft')show(k-1);});
+})();
+
+
+/* приведи друга */
+let refPhone='';const REFD=100;
+function refOk(){return !!refPhone;}
+/* вибір комплекту: картки ↔ форма */
+const f=$('#f');let pack='1';
+function setPack(v,user){pack=v;
+ $$('.pk').forEach(c=>{const on=c.dataset.pack===v;c.classList.toggle('sel',on);c.setAttribute('aria-checked',on);c.querySelector('.pick').textContent=on?'Обрано':'Обрати';});
+ $$('.opt').forEach(o=>{const i=o.querySelector('input');i.checked=i.value===v;o.classList.toggle('on',i.checked);});
+ $('#tot').textContent=fmt(PR[v]-(refOk()?REFD:0))+' ₴';$('#totbox').classList.toggle('hasdisc',refOk());$('#totQ').textContent=QTY[v]+' шт · + доставка за тарифом НП';
+ $('#chT').textContent=QTY[v]+' шт — '+fmt(PR[v])+' ₴';
+ $('#stp').textContent=fmt(PR[v]-(refOk()?REFD:0))+' ₴';$('#sts').textContent=v==='1'?'2 шт — 1 350 ₴/шт + 🎁':(QTY[v]+' шт · '+(v==='2'?'1 350':'1 250')+' ₴/шт + 🎁');
+ if(user)track('AddToCart',{value:PR[v],currency:'UAH',content_name:'Пароочисник '+QTY[v]+' шт'});
+}
+$$('.pk').forEach(c=>{c.addEventListener('click',()=>setPack(c.dataset.pack,true));c.addEventListener('keydown',e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();setPack(c.dataset.pack,true);}});});
+$$('.opt input').forEach(i=>i.addEventListener('change',()=>setPack(i.value,true)));
+$$('[data-setpack]').forEach(a=>a.addEventListener('click',()=>setPack(a.dataset.setpack,true)));
+setPack('1');
+
+/* форма */
+const nI=$('#fn'),pI=$('#fp'),sb=$('#sb'),ferr=$('#ferr'),rI=$('#fr');
+function normPhone(v){let d=v.replace(/\D/g,'');if(d.startsWith('380'))d=d.slice(2);else if(d.length===11&&d.startsWith('80'))d=d.slice(1);return d;}
+function validPhone(v){const d=normPhone(v);return /^0[3-9]\d{8}$/.test(d)&&!/^(\d)\1+$/.test(d.slice(3));}
+function err(el,id,on){el.classList.toggle('err',on);$('#'+id).style.display=on?'block':'none';el.setAttribute('aria-invalid',on);}
+nI.addEventListener('input',()=>err(nI,'mn',false));
+pI.addEventListener('input',()=>{err(pI,'mp',false);const d=pI.value.replace(/[^\d+]/g,'');if(d!==pI.value.replace(/[\s()-]/g,''))pI.value=d;});
+pI.addEventListener('blur',()=>{if(pI.value.trim()&&!validPhone(pI.value))err(pI,'mp',true);});
+function checkRef(show){const v=rI.value.trim();if(!v){refPhone='';err(rI,'mr',false);setPack(pack);return true;}
+ const d=normPhone(v),me=normPhone(pI.value);const ok=validPhone(v)&&d!==me;refPhone=ok?'+38'+d:'';if(show)err(rI,'mr',!ok);setPack(pack);return ok;}
+const rT=$('#rtog');rT.addEventListener('change',()=>{const on=rT.checked;$('#rfld').classList.toggle('on',on);if(on){rI.focus();}else{rI.value='';err(rI,'mr',false);checkRef(false);}});
+rI.addEventListener('input',()=>{err(rI,'mr',false);checkRef(false);});rI.addEventListener('blur',()=>checkRef(true));
+pI.addEventListener('change',()=>{if(rI.value)checkRef(true);});
+{let r=(qs.get('ref')||'').replace(/[^\d+]/g,'');try{if(r)sessionStorage.setItem('ref',r);else r=sessionStorage.getItem('ref')||'';}catch(_){}
+ if(r&&validPhone(r)){rI.value=r;rT.checked=true;$('#rfld').classList.add('on');$('#refban').classList.add('on');checkRef(false);utm.ref='+38'+normPhone(r);}}
+let sending=false;
+function showOk(n,phone){f.querySelector('.fields').style.display='none';$('#okt').textContent=n+', менеджер зателефонує на номер '+phone+', щоб підтвердити замовлення. Якщо номер вказали з помилкою — оновіть сторінку і залиште заявку ще раз.';f.querySelector('.ok').style.display='block';}
+f.addEventListener('submit',async e=>{
+ e.preventDefault();if(sending)return;
+ const n=nI.value.trim().replace(/[<>&"]/g,''),p=pI.value.trim();let bad=false;
+ if(n.length<2){err(nI,'mn',true);bad=true;}
+ if(!validPhone(p)){err(pI,'mp',true);bad=true;}
+ if(rT.checked&&!rI.value.trim()){err(rI,'mr',true);bad=true;}
+ else if(rI.value.trim()&&!checkRef(true)){bad=true;}
+ if(bad){(n.length<2?nI:(!validPhone(p)?pI:rI)).focus();return;}
+ const phone='+38'+normPhone(p);
+ /* захист від повторної заявки: той самий номер протягом 10 хв */
+ try{const last=JSON.parse(localStorage.getItem('lastOrder')||'null');if(last&&last.phone===phone&&Date.now()-last.t<6e5){showOk(n,phone);return;}}catch(_){}
+ sending=true;sb.disabled=true;sb.textContent='Надсилаємо…';ferr.style.display='none';
+ const price=PR[pack]-(refOk()?REFD:0);
+ const data={name:n,phone,pack,qty:QTY[pack],price,ref:refPhone,discount:refOk()?REFD:0,utm,page:location.pathname,website:f.elements.namedItem('website').value};
+ let ok=false;
+ if(ORDER_ENDPOINT){
+  try{const ctl=new AbortController();const tm=setTimeout(()=>ctl.abort(),12000);
+   const r=await fetch(ORDER_ENDPOINT,{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(data),signal:ctl.signal});
+   clearTimeout(tm);ok=r.ok;}catch(_){ok=false;}
+ }else{ok=true;} /* режим попереднього перегляду */
+ if(ok){
+  try{localStorage.setItem('lastOrder',JSON.stringify({phone,t:Date.now()}));}catch(_){}
+  if(!data.website)track('Lead',{value:price,currency:'UAH',content_name:'Пароочисник '+QTY[pack]+' шт'});
+  showOk(n,phone);
+ }else{
+  ferr.style.display='block';sb.disabled=false;sb.textContent='Підтвердити замовлення →';sending=false;
+ }
+});
+
+/* InitiateCheckout — один раз при переході до форми */
+let ic=false;$$('a[href="#order"]').forEach(a=>a.addEventListener('click',()=>{if(!ic){ic=true;track('InitiateCheckout',{value:PR[pack],currency:'UAH'});}}));
+
+/* до/після */
+const BA=[
+ ['ba_stove_before.webp','ba_stove_after.webp','Жирна кухонна плита','Латунна щітка + пара: пригорілий жир розм’якшується, лишається витерти серветкою.'],
+ ['ba_tile_before.webp','ba_tile_after.webp','Забруднені шви плитки','Щітка повільно вздовж шва, 2–3 проходи — бруд виходить зі швів.'],
+ ['ba_tap_before.webp','ba_tap_after.webp','Вапняний наліт на сантехніці','Мала щітка: наліт розм’якне, протріть змішувач до блиску.'],
+ ['ba_oven_before.webp','ba_oven_after.webp','Забруднене скло духовки','Пара розм’якшує жир на склі — знімаєте серветкою або скребком.']];
+const cmp=$('#cmp'),rg=cmp.querySelector('input'),bef=cmp.querySelector('.bef'),aft=cmp.querySelector('.aft');
+const setX=()=>cmp.style.setProperty('--x',rg.value+'%');rg.addEventListener('input',setX);rg.addEventListener('change',setX);
+$$('.tab').forEach(t=>t.addEventListener('click',()=>{const d=BA[+t.dataset.i];$$('.tab').forEach(x=>x.classList.toggle('on',x===t));
+ bef.src=d[0];aft.src=d[1];$('#baT').textContent=d[2];$('#baD').textContent=d[3];rg.value=50;cmp.style.setProperty('--x','50%');}));
+BA.forEach(d=>{const io=new IntersectionObserver(e=>{if(e[0].isIntersecting){d.slice(0,2).forEach(s=>{const i=new Image();i.src=s;});io.disconnect();}},{rootMargin:'300px'});io.observe(cmp);});
+
+/* демо-відео: ліниве завантаження, без звуку */
+const demo=$('#demo'),dv=demo.querySelector('video'),snd=demo.querySelector('.snd');
+function startDemo(){if(!dv.src)dv.src=dv.dataset.src;dv.muted=true;dv.play().then(()=>demo.classList.add('playing')).catch(()=>{});}
+demo.querySelector('.play').addEventListener('click',startDemo);
+snd.addEventListener('click',()=>{dv.muted=!dv.muted;snd.textContent=dv.muted?'🔇 Звук':'🔊 Звук';if(!dv.muted)dv.play();});
+new IntersectionObserver(e=>{if(e[0].isIntersecting){startDemo();}else if(!dv.paused){dv.pause();demo.classList.remove('playing');}},{threshold:.5}).observe(dv);
+
+/* декор: гірлянда і сніг (легкі, на паузі поза екраном) */
+const g=$('#garland'),cols=['#ff3b5c','#ffd23f','#3be27a','#3bd5f5','#b06bff'];let gh='';
+for(let i=0,x=8;x<1600;i++,x+=32)gh+='<i style="left:'+x+'px;background:'+cols[i%5]+';animation-delay:'+(i%5)*.3+'s"></i>';g.innerHTML=gh;
+const sn=$('#snow');let sh='';const R=k=>((Math.sin(k*9301+49297)*233280)%1+1)%1;
+for(let i=0;i<14;i++)sh+='<span class="flake" style="left:'+Math.round(R(i)*96)+'%;font-size:'+(10+Math.round(R(i+50)*12))+'px;animation-duration:'+(10+R(i+90)*8).toFixed(1)+'s;animation-delay:-'+(R(i+130)*16).toFixed(1)+'s">❄</span>';
+sn.innerHTML=sh;
+const hero=$('.hero');new IntersectionObserver(e=>{const v=e[0].isIntersecting;sn.classList.toggle('paused',!v);g.classList.toggle('paused',!v);}).observe(hero);
+
+/* поява блоків */
+const io=new IntersectionObserver(es=>es.forEach(x=>{if(x.isIntersecting){x.target.classList.add('in');io.unobserve(x.target);}}),{threshold:.1,rootMargin:'0px 0px -30px 0px'});
+$$('.rv').forEach(el=>io.observe(el));
+
+/* нижня панель: після кнопки першого екрана; ховається біля форми і коли відкрита клавіатура */
+const st=$('#st'),cta=$('#heroCta'),o=$('#order');let typing=false,formIn=false;
+const vv=window.visualViewport,baseH=vv?vv.height:innerHeight;
+function u(){const past=cta.getBoundingClientRect().bottom<0,kb=vv?vv.height<baseH*.75:false;st.classList.toggle('on',past&&!formIn&&!typing&&!kb);}
+new IntersectionObserver(e=>{formIn=e[0].isIntersecting;u();},{rootMargin:'0px 0px -35% 0px'}).observe(o);
+addEventListener('scroll',u,{passive:true});addEventListener('resize',u);if(vv)vv.addEventListener('resize',u);
+document.addEventListener('focusin',e=>{if(e.target.matches('input,textarea,select')){typing=true;u();}});
+document.addEventListener('focusout',()=>{typing=false;setTimeout(u,200);});
+u();
+})();
+</script>
+</body>
+</html>
